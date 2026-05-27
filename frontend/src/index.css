@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-medical-dark text-white min-h-screen overflow-x-hidden;
+    background: radial-gradient(circle at 50% 0%, #111827 0%, #0a0f1e 100%);
+  }
+
+  ::selection {
+    @apply bg-brand-500/30 text-brand-400;
+  }
+
+  /* Custom scrollbar for a premium look */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-[#0d1117];
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-[#1f2937] rounded-full border-2 border-[#0d1117];
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-[#374151];
+  }
+}
+
+/* Subtle micro-animations and utilities */
+@layer utilities {
+  .glass-panel {
+    @apply bg-medical-card/80 backdrop-blur-md border border-medical-border/50 shadow-xl;
+  }
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-[0_0_15px_rgba(74,222,128,0.2)] hover:border-brand-500/50;
+  }
+}

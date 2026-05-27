@@ -1,0 +1,154 @@
+﻿
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\App.jsx
+  1:8   error  'React' is defined but never used      no-unused-vars
+  1:17  error  'useEffect' is defined but never used  no-unused-vars
+  3:19  error  'toast' is defined but never used      no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\components\Layout.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\components\Match\CompatibilityWheel.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\components\UI\GlobalState.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\components\UI\Modal.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\components\UI\StatusBadge.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\components\UI\UrgencyBadge.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\components\Viability\ViabilityTimer.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\hooks\useWebSocket.js
+  27:25  error  'e' is defined but never used  no-unused-vars
+  27:28  error  Empty block statement          no-empty
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\Analytics.jsx
+   1:8   error  'React' is defined but never used  no-unused-vars
+  46:30  error  'e' is defined but never used      no-unused-vars
+  46:33  error  Empty block statement              no-empty
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\AuditLogs.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\Dashboard.jsx
+    1:8   error  'React' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          no-unused-vars
+   47:18  error  'err' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            no-unused-vars
+   84:22  error  'fallbackErr' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    no-unused-vars
+  101:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+   99 |
+  100 |     useEffect(() => {
+> 101 |         fetchData();
+      |         ^^^^^^^^^ Avoid calling setState() directly within an effect
+  102 |     }, [fetchData]);
+  103 |
+  104 |     const pieData = Object.entries(data.patientStatusBreakdown).map(([name, value]) => ({  react-hooks/set-state-in-effect
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\Donors.jsx
+  92:13  error  Parsing error: Adjacent JSX elements must be wrapped in an enclosing tag
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\Login.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\Logs.jsx
+   1:8   error  'React' is defined but never used        no-unused-vars
+   2:23  error  'Database' is defined but never used     no-unused-vars
+   2:33  error  'Search' is defined but never used       no-unused-vars
+   2:41  error  'ChevronDown' is defined but never used  no-unused-vars
+   2:54  error  'ChevronUp' is defined but never used    no-unused-vars
+  24:17  error  'e' is defined but never used            no-unused-vars
+  24:20  error  Empty block statement                    no-empty
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\MatchEngine.jsx
+   1:8   error  'React' is defined but never used  no-unused-vars
+  51:17  error  'e' is defined but never used      no-unused-vars
+  66:17  error  'e' is defined but never used      no-unused-vars
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\Patients.jsx
+  99:13  error  Parsing error: Adjacent JSX elements must be wrapped in an enclosing tag
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\PriorityQueue.jsx
+   1:8   error  'React' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 no-unused-vars
+  11:20  error  Error: Cannot access variable before it is declared
+
+`fetchQueue` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+   9 |     
+  10 |     useEffect(() => {
+> 11 |         if (organ) fetchQueue(organ);
+     |                    ^^^^^^^^^^ `fetchQueue` accessed before it is declared
+  12 |     }, [organ]);
+  13 |
+  14 |     const fetchQueue = async (selectedOrgan) => {
+
+  12 |     }, [organ]);
+  13 |
+> 14 |     const fetchQueue = async (selectedOrgan) => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 15 |         try {
+     | ^^^^^^^^^^^^^
+> 16 |             const res = await api.get(`/patients/queue/${selectedOrgan}`);
+     | ^^^^^^^^^^^^^
+> 17 |             setQueue(res.data);
+     | ^^^^^^^^^^^^^
+> 18 |         } catch (error) {
+     | ^^^^^^^^^^^^^
+> 19 |             console.error(error);
+     | ^^^^^^^^^^^^^
+> 20 |         }
+     | ^^^^^^^^^^^^^
+> 21 |     };
+     | ^^^^^^^ `fetchQueue` is declared here
+  22 |
+  23 |     const handleOrganChange = (e) => {
+  24 |         const selected = e.target.value;  react-hooks/immutability
+
+C:\Users\moune\OneDrive\Desktop\lifelink\frontend\src\pages\QueryPanel.jsx
+   1:8    error    'React' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   no-unused-vars
+  20:12   error    'views' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          no-unused-vars
+  43:17   error    Error: Cannot access variable before it is declared
+
+`runQuery` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+  41 |             if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+  42 |                 e.preventDefault();
+> 43 |                 runQuery();
+     |                 ^^^^^^^^ `runQuery` accessed before it is declared
+  44 |             }
+  45 |         };
+  46 |         window.addEventListener('keydown', handleKeyDown);
+
+  48 |     }, [sql]);
+  49 |
+> 50 |     const runQuery = async () => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 51 |         if (!sql.trim()) return;
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 52 |         setLoading(true);
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |         setLoading(false);
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 63 |     };
+     | ^^^^^^^ `runQuery` is declared here
+  64 |
+  65 |     const downloadCSV = () => {
+  66 |         if (!result || !result.rows || result.rows.length === 0) return;  react-hooks/immutability
+  48:8    warning  React Hook useEffect has a missing dependency: 'runQuery'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         react-hooks/exhaustive-deps
+  86:127  error    Unnecessary escape character: \-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    no-useless-escape
+
+Γ£û 40 problems (39 errors, 1 warning)
+

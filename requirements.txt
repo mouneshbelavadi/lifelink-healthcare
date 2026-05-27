@@ -1,0 +1,148 @@
+# ============================================================
+# LIFELINK — PROJECT REQUIREMENTS
+# Smart Organ Donation & Procurement Management System
+# VTU DBMS Mini Project | Oxford College of Engineering
+# ============================================================
+# Install instructions at the bottom of this file.
+# Node.js version required: v18.0.0 or higher
+# MySQL version required: 8.0 or higher
+# ============================================================
+
+
+# ============================================================
+# BACKEND DEPENDENCIES (Node.js / npm)
+# Run: npm install inside /backend folder
+# ============================================================
+
+## Core Framework
+express                 ^4.18.2     # Express.js web framework for REST API
+
+## Database
+mysql2                  ^3.6.0      # MySQL driver with Promise support + connection pooling
+
+## Authentication & Security
+jsonwebtoken            ^9.0.2      # JWT token generation and verification
+bcrypt                  ^5.1.1      # Password hashing (10 salt rounds)
+cors                    ^2.8.5      # Cross-origin resource sharing for React frontend
+
+## Real-time Communication
+ws                      ^8.14.2     # WebSocket server for real-time alerts
+
+## Environment & Utilities
+dotenv                  ^16.3.1     # Load .env config variables
+
+
+# ============================================================
+# BACKEND DEV DEPENDENCIES
+# ============================================================
+
+nodemon                 ^3.0.1      # Auto-restart server on file changes
+
+
+# ============================================================
+# FRONTEND DEPENDENCIES (React / npm)
+# Run: npm install inside /frontend folder
+# ============================================================
+
+## React Core (installed via Vite template)
+react                   ^18.2.0     # React UI library
+react-dom               ^18.2.0     # React DOM renderer
+
+## Routing
+react-router-dom        ^6.18.0     # Client-side routing for SPA pages
+
+## HTTP Client
+axios                   ^1.6.0      # HTTP client for calling Express API
+
+## Charts & Data Visualization
+recharts                ^2.9.0      # Chart library (BarChart, LineChart, PieChart)
+
+## Notifications
+react-hot-toast         ^2.4.1      # Toast notifications for alerts and confirmations
+
+## Icons
+lucide-react            ^0.292.0    # Clean SVG icon library
+
+
+# ============================================================
+# FRONTEND DEV DEPENDENCIES
+# ============================================================
+
+vite                    ^5.0.0      # Fast build tool / dev server (React)
+@vitejs/plugin-react     ^4.1.0     # Vite plugin for React JSX
+tailwindcss             ^3.3.5      # Utility-first CSS framework
+postcss                 ^8.4.31     # PostCSS (required by Tailwind)
+autoprefixer            ^10.4.16    # Auto vendor prefixes (required by Tailwind)
+
+
+# ============================================================
+# SYSTEM / GLOBAL REQUIREMENTS
+# (Install these manually before starting)
+# ============================================================
+
+Node.js                 v18+        # https://nodejs.org/en/download
+XAMPP                   latest      # https://www.apachefriends.org/ (includes MySQL 8)
+  OR
+MySQL Workbench         8.0+        # https://dev.mysql.com/downloads/workbench/
+
+Google Antigravity IDE  latest      # https://antigravity.google/download
+
+
+# ============================================================
+# QUICK INSTALL COMMANDS
+# ============================================================
+
+## 1. Backend
+#    cd lifelink/backend
+#    npm install
+
+## 2. Frontend
+#    cd lifelink/frontend
+#    npm install
+
+## 3. Or install individual packages manually:
+
+# Backend core:
+# npm install express mysql2 jsonwebtoken bcrypt cors ws dotenv
+# npm install -D nodemon
+
+# Frontend core:
+# npm create vite@latest frontend -- --template react
+# cd frontend
+# npm install axios react-router-dom recharts react-hot-toast lucide-react
+# npm install -D tailwindcss postcss autoprefixer
+# npx tailwindcss init -p
+
+
+# ============================================================
+# GOOGLE FONTS USED (add to index.html <head>)
+# ============================================================
+
+# DM Sans     — Main UI font (clean medical aesthetic)
+# JetBrains Mono — SQL editor / monospace values
+
+# Add this link tag to frontend/index.html:
+# <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+
+# ============================================================
+# ENVIRONMENT VARIABLES (.env in /backend)
+# ============================================================
+
+# DB_HOST=localhost
+# DB_USER=root
+# DB_PASSWORD=
+# DB_NAME=lifelink_db
+# JWT_SECRET=lifelink_super_secret_2024
+# PORT=5000
+# WS_PORT=5001
+
+
+# ============================================================
+# PORTS USED
+# ============================================================
+
+# 3000  → React frontend (Vite dev server)
+# 5000  → Express.js REST API
+# 5001  → WebSocket server (real-time alerts)
+# 3306  → MySQL database (XAMPP default)
